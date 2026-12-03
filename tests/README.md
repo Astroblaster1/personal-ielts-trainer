@@ -21,6 +21,8 @@ sources directly (Node 22.6 or newer; the database tests need Node 22.13 or newe
 | `i18n.test.ts` | Russian and English texts: same keys, same {values}, nothing empty |
 | `auth.test.ts` | Sign-in: genuine and forged Cloudflare Access passes, keys cache, fail-closed settings, developer sign-in |
 | `security.test.ts` | Requests from other sites, content type, size limit, safe responses |
+| `sync.test.ts` | Cloud sync: push and pull on the real SQL, last write wins, duplicates, isolation of users, statement budget |
+| `worker.test.ts` | The Worker entry point: sign-in gate, routes, request checks, error answers |
 | `migrations.test.ts` | Cloud database: the real SQL migrations applied to an empty SQLite database, constraints, user isolation, sync log |
 | `vocabulary.test.ts` | Vocabulary: seed words, boxes and review dates, practice sessions, exercises |
 | `content.test.ts` | English texts of Reading, Listening, Writing, Speaking |
