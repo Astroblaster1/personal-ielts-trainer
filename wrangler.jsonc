@@ -1,5 +1,5 @@
 {
-  "name": "personal-ielts-trainer",
+  "name": "astroblastereng",
   "main": "worker/index.ts",
   "compatibility_date": "2026-10-19",
   "assets": {
@@ -17,12 +17,7 @@
       "database_id": "b7f35ade-4c18-4397-a602-b29d91bd95e7",
       "migrations_dir": "migrations"
     }
-{
-  // ...
-  "vars": {
-    "ALLOWED_EMAILS": "orlovdove@gmail.com",
-    "POLICY_AUD": "bc19ccbb2f8b6662f816c1cb39069c2b6e6f14256e559f2221a673228400d063",
-    "TEAM_DOMAIN": "https://имя.cloudflareaccess.com"
-  },
-  // ...
+  ]
+  // Secrets (TEAM_DOMAIN, POLICY_AUD, ALLOWED_EMAILS) are NOT written here: they are set in the
+  // Cloudflare dashboard (Settings -> Variables and Secrets), see docs/AUTH.md.
 }
